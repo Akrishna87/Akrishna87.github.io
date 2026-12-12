@@ -1,0 +1,708 @@
+{
+ "owner": "Akrishna87",
+ "groups": [
+  {
+   "id": "listen",
+   "title": "Listen and watch",
+   "blurb": "Music, podcasts, radio, audiobooks read aloud, videos and photos."
+  },
+  {
+   "id": "read",
+   "title": "Read and documents",
+   "blurb": "PDFs, books, feeds, a dictionary and the files on your phone."
+  },
+  {
+   "id": "plan",
+   "title": "Plan and organise",
+   "blurb": "Tasks, notes, a calendar, mail and the things that run out."
+  },
+  {
+   "id": "money",
+   "title": "Money",
+   "blurb": "Spending, savings, stocks, insurance and shared bills."
+  },
+  {
+   "id": "phone",
+   "title": "Weather and phone",
+   "blurb": "Weather, screen time and your signal."
+  }
+ ],
+ "apps": [
+  {
+   "id": "isaialai",
+   "group": "listen",
+   "name": "Isaialai",
+   "local": "இசையலை",
+   "tagline": "A music player for the songs already on your phone. No imports, no ads.",
+   "also": {
+    "label": "Also on iPhone, as a web app",
+    "url": "https://akrishna87.github.io/isaialai-ios/"
+   },
+   "about": "Isaialai means \"music wave\" in Tamil: isai (music) + alai (wave). The app was first called \"My Music\".",
+   "highlights": [
+    "Home · Search · Library along the bottom, with a mini player above them tinted in the current song's cover colour",
+    "Home greets you by time of day and has quick tiles (Liked songs, Shuffle all, recent albums), plus rows for Jump back…",
+    "Search matches songs, artists, albums and folders as you type",
+    "Your Library has filter chips for Songs, Albums, Artists, Composers, Folders and Playlists"
+   ],
+   "sources": [
+    {
+     "repo": "isaialai",
+     "tag": "music-player-latest",
+     "apk": "Isaialai.apk"
+    },
+    {
+     "repo": "Akrishna87",
+     "tag": "music-player-latest",
+     "apk": "Isaialai.apk"
+    }
+   ]
+  },
+  {
+   "id": "kural",
+   "group": "listen",
+   "name": "Podwave",
+   "tagline": "A podcast player that opens on your shows, with a queue you control.",
+   "about": "Podwave is a free podcast player for Android. It has no account, ads or tracking. It opens on your shows rather than on promotions, and brings together the features people like most in Pocket Casts, Overcast, Apple Podcasts, Castro and AntennaPod.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "kural",
+     "tag": "podcasts-latest",
+     "apk": "Podwave.apk"
+    }
+   ]
+  },
+  {
+   "id": "vaanalai",
+   "group": "listen",
+   "name": "Vaanalai",
+   "local": "வானலை",
+   "tagline": "Live internet radio from around the world, including your own country.",
+   "about": "Vaanalai (vaan, sky + alai, wave: the Tamil word for the airwaves) plays live internet radio from around the world, including your own country's stations. The stations come from the free, community-run Radio Browser directory, which lists about 50,000 of them.",
+   "highlights": [
+    "Home shows the most popular stations in your country, worked out from your SIM card or phone settings",
+    "Browse by genre or language",
+    "Search by station name, city, language or genre, either everywhere or only in your country",
+    "Favourites: tap ♡ on any station to keep it"
+   ],
+   "sources": [
+    {
+     "repo": "vaanalai",
+     "tag": "radio-latest",
+     "apk": "Vaanalai.apk"
+    }
+   ]
+  },
+  {
+   "id": "vasi",
+   "group": "listen",
+   "name": "Vaasi",
+   "local": "வாசி",
+   "tagline": "Turns a PDF into natural speech, read aloud on your phone.",
+   "about": "Vaasi (வாசி, \"read!\") is an Android app that turns a PDF into natural, human-sounding speech. The voices are Kokoro, an open neural text-to-speech model, running on the phone itself through sherpa-onnx.",
+   "highlights": [
+    "Add a PDF with the Add PDF button, or open or share one to Vaasi from Files, Gmail, a browser or any other app",
+    "Cleans up the text first",
+    "Starts where the book starts",
+    "Reads it aloud sentence by sentence, highlighting the sentence being spoken"
+   ],
+   "sources": [
+    {
+     "repo": "vasi",
+     "tag": "vaasi-latest",
+     "apk": "Vaasi.apk"
+    },
+    {
+     "repo": "Akrishna87",
+     "tag": "vaasi-latest",
+     "apk": "Vaasi.apk"
+    }
+   ]
+  },
+  {
+   "id": "myvideos",
+   "group": "listen",
+   "name": "My Videos",
+   "tagline": "A video player for the movies already on your phone. No imports, no ads.",
+   "about": "A native Android video player for the movies and videos already saved on your phone. It plays them straight from storage.",
+   "highlights": [
+    "Videos lists every video on the phone with a thumbnail, its length, quality (720p, 1080p, 4K…) and size",
+    "Continue watching at the top shows videos you started but didn't finish, with how much is left",
+    "Folders groups videos by where they are (Camera, Download, WhatsApp Video, Movies…)",
+    "Search matches video and folder names as you type"
+   ],
+   "sources": [
+    {
+     "repo": "Akrishna87",
+     "tag": "video-player-latest",
+     "apk": "MyVideos.apk"
+    },
+    {
+     "repo": "myvideos",
+     "tag": "video-player-latest",
+     "apk": "MyVideos.apk"
+    }
+   ],
+   "code": "https://github.com/Akrishna87/Akrishna87/tree/main/video-player-android"
+  },
+  {
+   "id": "lumen",
+   "group": "listen",
+   "name": "Lumen",
+   "tagline": "A photo gallery designed like Apple's Photos, for the pictures already on your phone.",
+   "about": "A photo gallery for Android designed the way Apple designs Photos for iPhone: iOS colours, layouts, controls and gestures, set in Inter, an open-source typeface designed along the same lines as Apple's San Francisco. It shows the photos and videos already on your phone, straight from storage.",
+   "highlights": [
+    "Library: every photo and video in one grid, oldest at the top and newest at the bottom, where it opens",
+    "Filter: the button next to Select shows only Favorites, Photos, Videos, Edited (copies saved by Lumen's editor) or…",
+    "Undo: after hiding or unhiding, favouriting several photos, or adding to or removing from an album, a banner offers…",
+    "Select: tap Select, then tap photos, or drag your finger sideways across the grid to pick a whole run of them (it…"
+   ],
+   "sources": [
+    {
+     "repo": "Lumen",
+     "tag": "lumen-latest",
+     "apk": "Lumen.apk"
+    },
+    {
+     "repo": "Akrishna87",
+     "tag": "gallery-latest",
+     "apk": "Lumen.apk"
+    }
+   ]
+  },
+  {
+   "id": "saveit",
+   "group": "listen",
+   "name": "SaveIt",
+   "tagline": "Saves videos and songs from YouTube, Instagram, Facebook and many other sites, as MP3, M4A or MP4.",
+   "note": "Use SaveIt.apk. The older-phones build is only for very old phones where the main one won't install.",
+   "about": "SaveIt saves a video's sound as a song, as an MP3 or an M4A, with the title, artist and cover art filled in, or saves the whole video as an MP4. Songs go into your Music/SaveIt folder and videos into Movies/SaveIt, so your other music and gallery apps see them too. It was called SongGrab in its first builds and installs over it. Save only what you're allowed to keep: your own uploads, Creative Commons or public-domain audio, or songs and videos you have permission to download.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "Akrishna87",
+     "tag": "saveit-latest",
+     "apk": "SaveIt.apk"
+    },
+    {
+     "repo": "songgrab",
+     "tag": "songgrab-latest",
+     "apk": "SongGrab.apk"
+    }
+   ],
+   "code": "https://github.com/Akrishna87/Akrishna87/tree/main/saveit-android"
+  },
+  {
+   "id": "mytorrents",
+   "group": "listen",
+   "name": "My Torrents",
+   "tagline": "A BitTorrent app. Add a magnet link or a .torrent file and it downloads to your phone.",
+   "about": "A native Android BitTorrent app. Add a magnet link or a .torrent file and it downloads into Download/Torrents on your phone, where your Files app, gallery and music player can find it.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "mytorrents",
+     "tag": "torrent-latest",
+     "apk": "MyTorrents.apk"
+    }
+   ]
+  },
+  {
+   "id": "pakkam",
+   "group": "read",
+   "name": "Pakkam",
+   "local": "பக்கம்",
+   "tagline": "Read, highlight, sign and edit PDFs. Combine, split, compress and protect them. No internet needed.",
+   "about": "Pakkam does what Adobe Acrobat Reader does with a paid subscription, without the AI features, without an account and without the internet. The app has no INTERNET permission, so documents never leave the phone.",
+   "highlights": [
+    "Fast, sharp pages drawn by PDFium (the PDF engine in Chrome), including annotations and form fields made in other apps",
+    "Continuous scroll or page by page",
+    "Search with every match highlighted, and next/previous",
+    "Table of contents, page thumbnails, your own bookmarks, and a list of all comments"
+   ],
+   "sources": [
+    {
+     "repo": "Akrishna87",
+     "tag": "pakkam-latest",
+     "apk": "Pakkam.apk"
+    }
+   ],
+   "code": "https://github.com/Akrishna87/Akrishna87/tree/main/pakkam-android"
+  },
+  {
+   "id": "folio",
+   "group": "read",
+   "name": "Folio",
+   "tagline": "Free audiobooks and ebooks from LibriVox and Project Gutenberg.",
+   "about": "Folio is a free, Libby-style app for public-domain audiobooks and ebooks. Search, tap a book, then listen or read, and download anything to use offline. There are no accounts or ads.",
+   "highlights": [
+    "Home has a Continue row for the books you've started, the most popular audiobooks and ebooks, and browse tiles by…",
+    "Search looks in both catalogs at once as you type",
+    "Book pages show the cover, author, length, licence and description, plus Play / Read and Download",
+    "Audiobook player with chapters (\"parts\"), 10 s back and 30 s forward, speeds from 0.75× to 2.5×, a sleep timer (minutes…"
+   ],
+   "sources": [
+    {
+     "repo": "folio",
+     "tag": "books-latest",
+     "apk": "Folio.apk"
+    }
+   ]
+  },
+  {
+   "id": "vellum",
+   "group": "read",
+   "name": "Vellum",
+   "tagline": "An RSS reader in Apple's iOS style. It fetches and stores your feeds on the phone itself.",
+   "about": "A standalone RSS reader that fetches, parses and stores feeds on the phone. It doesn't need Chrome, a website or a relay. The design follows Apple's iOS conventions, set in Inter.",
+   "highlights": [
+    "Subscribe by feed URL or website address: the app finds the site's feed",
+    "RSS 2.0, RSS 1.0/RDF and Atom, including podcast and YouTube feeds",
+    "Discover feeds: a directory of 38 popular feeds across 7 topics (Tech, Cloud & AI, News, India, Business, Science,…",
+    "Folders: group feeds (set when adding, from Discover by topic, or with ✎ in Manage feeds), each with a combined view…"
+   ],
+   "sources": [
+    {
+     "repo": "Akrishna87",
+     "tagPrefix": "rss-reader-v",
+     "apk": "rss-reader.apk"
+    }
+   ],
+   "code": "https://github.com/Akrishna87/Akrishna87/tree/main/android"
+  },
+  {
+   "id": "offline-dictionary-android",
+   "group": "read",
+   "name": "Offline Dictionary",
+   "tagline": "An English dictionary that works with no internet, plus a pocket library of classic books.",
+   "about": "An English dictionary that works with no internet at all. The app has no permissions, not even network.",
+   "highlights": [
+    "Instant search-as-you-type, common words first",
+    "Finds the base word for inflections: abetted, abhorred, running, cities",
+    "\"Did you mean…\" suggestions for misspelled words",
+    "Word of the day, a random word button, and recent searches"
+   ],
+   "sources": [
+    {
+     "repo": "offline-dictionary-android",
+     "tag": "latest",
+     "apk": "OfflineDictionary.apk"
+    }
+   ]
+  },
+  {
+   "id": "docmorph",
+   "group": "read",
+   "name": "DocMorph",
+   "tagline": "Converts images, PDFs, Word, text and Markdown files between formats, entirely on the phone.",
+   "about": "A document converter that works entirely on the phone, with no uploads and no network permission. It converts between images, PDF, Word (.docx), plain text and Markdown. Needs Android 10 or newer.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "doc-converter-android-",
+     "latest": true,
+     "apkPattern": "DocMorph-v[\\d.]+\\.apk"
+    }
+   ]
+  },
+  {
+   "id": "8zip",
+   "group": "read",
+   "name": "8zip",
+   "tagline": "A 7-Zip-style file manager. Make and open 7z, zip and tar archives, and extract RAR.",
+   "about": "A file manager and archiver. Browse your phone's storage, compress to 7z, zip, tar and tar.gz, and extract those plus RAR. Every archive it makes is read back and checked before it's handed over.",
+   "highlights": [
+    "Open with 8zip from a browser, mail or chat app, and pick just the files you want out of an archive",
+    "Password zips in AES-256, or a compatible mode that opens on any Windows or Mac",
+    "A home-screen widget with one-tap Extract for the newest download",
+    "Deleted items go to a Trash you can restore from for 30 days"
+   ],
+   "sources": [
+    {
+     "repo": "8zip",
+     "latest": true,
+     "apk": "8zip.apk"
+    }
+   ]
+  },
+  {
+   "id": "daybook",
+   "group": "plan",
+   "name": "Daybook",
+   "tagline": "Notes and tasks in one app, all kept on your phone.",
+   "about": "Daybook is notes and tasks in one app: Evernote-style notebooks and notes, with Todoist-style tasks and Quick Add. A note can hold the tasks that come out of it, so a meeting's notes and its action items stay together.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "daybook",
+     "tag": "daybook-latest",
+     "apk": "Daybook.apk"
+    },
+    {
+     "repo": "Akrishna87",
+     "tag": "daybook-latest",
+     "apk": "Daybook.apk"
+    }
+   ]
+  },
+  {
+   "id": "doable",
+   "group": "plan",
+   "name": "Doable",
+   "tagline": "A to-do app: type tasks in plain words, with projects, labels and reminders.",
+   "about": "Doable is a to-do app: Todoist-style tasks with Quick Add, projects, labels, reminders and repeating tasks. Everything stays on your phone: there are no accounts, no ads and no internet access.",
+   "highlights": [
+    "Quick Add: tap + and type a task in plain words",
+    "Today shows overdue tasks (with Reschedule), then today's, with a progress bar",
+    "Projects with sub-projects, sections, favourites, colours and archiving, viewed as a list, a board (a column per…",
+    "Labels and saved filters in Todoist's filter language, for example today | overdue, #Work & p1, @home & !no date, due…"
+   ],
+   "sources": [
+    {
+     "repo": "Doable",
+     "tag": "doable-latest",
+     "apk": "Doable.apk"
+    }
+   ]
+  },
+  {
+   "id": "dayline",
+   "group": "plan",
+   "name": "Dayline",
+   "tagline": "A calendar with a month view, an agenda, repeating events and reminders.",
+   "about": "Dayline is a calendar app with what you'd expect from Google Calendar: schedule, day, 3-day, week and month views, repeating events, notifications, time zones, .ics import and export, and widgets. Everything stays on your phone: there are no accounts, no ads and no internet access.",
+   "highlights": [
+    "Views: Schedule (the next three months, day by day), and on the Calendar tab Day, 3 days, Week and Month",
+    "New events in plain words: tap + and type the title the way you'd say it",
+    "Events: all-day or with times, over several days, in their own time zone, with a place, notes, guests, a colour of…",
+    "Repeats like Google Calendar's"
+   ],
+   "sources": [
+    {
+     "repo": "Dayline",
+     "tag": "dayline-latest",
+     "apk": "Dayline.apk"
+    }
+   ]
+  },
+  {
+   "id": "jotter",
+   "group": "plan",
+   "name": "Jotter",
+   "tagline": "Notes in notebooks, with tags, checklists and simple formatting.",
+   "about": "Jotter is a notes app in the spirit of Evernote: notebooks and stacks, tags, checklists, rich formatting, photos, scans, recordings, sketches, reminders and powerful search. Everything stays on your phone: there are no accounts, no ads and no internet access.",
+   "highlights": [
+    "Home: buttons to start a note, checklist, photo, scan, recording, sketch or a note from a template",
+    "Writing: notes open ready to read",
+    "Attachments: photos from the gallery or the camera, document scans (made grey and high-contrast, like a scan), audio…",
+    "Organising: notebooks, grouped into stacks"
+   ],
+   "sources": [
+    {
+     "repo": "Jotter",
+     "tag": "jotter-latest",
+     "apk": "Jotter.apk"
+    }
+   ]
+  },
+  {
+   "id": "mail-android",
+   "group": "plan",
+   "name": "Mailroom",
+   "tagline": "A simple email app for Gmail, Yahoo and Outlook. No server and no ads; your passwords stay encrypted on your phone.",
+   "about": "A simple email app for Android that works with Gmail, Yahoo Mail and Outlook / Hotmail. Built for personal use: no server, no ads, and your passwords stay encrypted on your phone.",
+   "highlights": [
+    "One Gmail, Yahoo or Outlook account",
+    "Inbox and all other folders, with unread counts",
+    "Read plain and formatted (HTML) email; links open in your browser, scripts are blocked",
+    "Write, reply, reply all and forward"
+   ],
+   "sources": [
+    {
+     "repo": "mail-android",
+     "latest": true,
+     "apk": "Mailroom.apk"
+    }
+   ]
+  },
+  {
+   "id": "expiro",
+   "group": "plan",
+   "name": "Expiro",
+   "tagline": "Track what you have and when it expires, with a reminder before the date.",
+   "about": "Add an item with its count, weight and expiry date, and get a notification before it expires and again on the day. Mark things as used up from the app or the notification. Everything is stored on the phone. Needs Android 8 or newer.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "expiro",
+     "latest": true,
+     "apkPattern": "expiro-v[\\d.]+\\.apk"
+    }
+   ]
+  },
+  {
+   "id": "tomorrows-bag-android",
+   "group": "plan",
+   "name": "Tomorrow's Bag",
+   "channel": "test",
+   "tagline": "Pick the notebooks your child needs to pack for school tomorrow.",
+   "about": "A native Android app for tracking which notebooks a kid needs to bring to school the next day — no sign-up, no account, everything stays on the device.",
+   "highlights": [
+    "Kid mode — greets the kid by name, shows their class, a subject grid to tap for tomorrow, a note field, and an \"All…",
+    "Parent mode — kid's name/class/location, a usual weekly plan per weekday (suggests subjects automatically), manage…",
+    "Everything stored locally (Room database + SharedPreferences) — fully standalone, not connected to any account or the…"
+   ],
+   "sources": [
+    {
+     "repo": "tomorrows-bag-android",
+     "tag": "latest-debug",
+     "apkPattern": "app-debug-v(\\d+)\\.apk"
+    }
+   ]
+  },
+  {
+   "id": "selavu",
+   "group": "money",
+   "name": "Selavu",
+   "local": "செலவு",
+   "tagline": "Track spending and income, with budgets, repeating bills and charts. All on your phone.",
+   "about": "Log what you spend and what you earn, see where the money went, and know how much is left in your budget. Everything stays on the phone: no account, no bank linking, and no INTERNET permission.",
+   "highlights": [
+    "Day, Week, Month or Year at the top; ‹ › step through them, and tapping the label goes back to today",
+    "Balance for the period, with income and spending under it",
+    "Every entry, grouped by day with each day's total; tap one to change or delete it",
+    "Big Expense and Income buttons at the bottom"
+   ],
+   "sources": [
+    {
+     "repo": "selavu",
+     "tag": "selavu-latest",
+     "apk": "Selavu.apk"
+    },
+    {
+     "repo": "Akrishna87",
+     "tag": "selavu-latest",
+     "apk": "Selavu.apk"
+    }
+   ]
+  },
+  {
+   "id": "semippu",
+   "group": "money",
+   "name": "Selvam",
+   "local": "செல்வம்",
+   "tagline": "Savings scheme calculators at current government rates, and loan EMIs with part payments.",
+   "about": "Selvam means \"wealth\" in Tamil. It works out what India's popular savings schemes pay, at the government's current rates, with a year-by-year table.",
+   "highlights": [],
+   "sources": [
+    {
+     "repo": "semippu",
+     "tag": "semippu-latest",
+     "apk": "Selvam.apk"
+    }
+   ]
+  },
+  {
+   "id": "Sievr",
+   "group": "money",
+   "name": "Sievr",
+   "tagline": "A free stock screener for Indian markets (NSE and BSE), with ready-made screens, alerts and backtesting.",
+   "about": "A free stock screener for Indian markets (NSE and BSE), for Android. No account, no paywall: the features other screeners charge for are calculated on the phone from one end-of-day data file that's rebuilt every weekday evening.",
+   "highlights": [
+    "120+ metrics: valuation, profitability, growth, financial health, cash flow, dividends, ownership, analyst targets,…",
+    "39 ready-made screens",
+    "Plain-English screens, worked out offline",
+    "Custom formulas: PE 20 AND Price > SMA200"
+   ],
+   "sources": [
+    {
+     "repo": "Sievr",
+     "tag": "app-latest",
+     "apk": "Sievr.apk"
+    }
+   ]
+  },
+  {
+   "id": "policyvault",
+   "group": "money",
+   "name": "PolicyVault",
+   "tagline": "Every insurance policy in one place, with renewal reminders. Nothing leaves the phone.",
+   "about": "A personal insurance tracker for health, term, life, car, bike, accident, travel, home and office cover. It reminds you before each renewal, and keeps everything on the phone with no account or network access.",
+   "highlights": [
+    "Renewal reminders 30, 7 and 1 day before each date",
+    "A dashboard of total cover, yearly premium and what renews soon",
+    "Mark renewed moves a policy's dates a year forward in one tap",
+    "Export and import the whole vault as a backup file"
+   ],
+   "sources": [
+    {
+     "repo": "insurance_tracker",
+     "tag": "app-latest",
+     "apk": "PolicyVault.apk"
+    }
+   ]
+  },
+  {
+   "id": "splitzy",
+   "group": "money",
+   "name": "Splitzy",
+   "tagline": "Split shared expenses with friends and groups, and settle up. Works offline.",
+   "about": "An expense-sharing app for groups and friends. Add who paid and how to split it, and Splitzy keeps the balances and works out the fewest payments to settle up. Data lives on the phone.",
+   "highlights": [
+    "Six ways to split: equal, exact, percent, shares, adjustments and itemised",
+    "Receipt scanning that reads line items on the phone",
+    "Each expense in its own currency",
+    "Repeating expenses and settle-up reminders"
+   ],
+   "sources": [
+    {
+     "repo": "splitwise-android",
+     "tag": "latest",
+     "apk": "Splitzy.apk"
+    }
+   ],
+   "channel": "test"
+  },
+  {
+   "id": "budget-tracker-android",
+   "group": "money",
+   "name": "Budget Tracker",
+   "channel": "test",
+   "tagline": "Expenses, income, recurring costs and budgets. All on your phone.",
+   "about": "A native Android budget tracker: expenses, income, recurring monthly expenses, and per-category budgets. Kotlin + Jetpack Compose + Room, fully local (no account, no internet needed).",
+   "highlights": [
+    "Add income/expense entries (amount, date, category/payment method or income source, note), with quick-add chips and…",
+    "Editable categories with optional monthly budgets",
+    "Dashboard: month picker, income/expense/net, category budget progress — tap a category to see its individual entries",
+    "\"Repeat last expense\" one-tap button, reachable via a FAB"
+   ],
+   "sources": [
+    {
+     "repo": "budget-tracker-android",
+     "tag": "latest-debug",
+     "apkPattern": "app-debug-v(\\d+)\\.apk"
+    }
+   ]
+  },
+  {
+   "id": "vaanilai",
+   "group": "phone",
+   "name": "Vaanilai",
+   "local": "வானிலை",
+   "tagline": "Weather forecasts side by side, plus a live map of named storms.",
+   "about": "Vaanilai (Tamil for weather) brings together the forecasts of weather services from around the world and shows them side by side. It also has a live wind-flow map that shows the world's named storms (hurricanes, typhoons and cyclones) with their names, strength and tracks.",
+   "highlights": [
+    "Weather: right now, the next 48 hours and 7 days for your location or any place you search for",
+    "Every source side by side",
+    "Air quality (US and European AQI, PM2.5, PM10, ozone, NO₂, SO₂, dust) from Copernicus CAMS, and waves and swell for…",
+    "Official alerts: US National Weather Service watches and warnings, plus a banner when a named storm is within 2,000 km…"
+   ],
+   "sources": [
+    {
+     "repo": "vaanilai",
+     "tag": "weather-latest",
+     "apk": "Vaanilai.apk"
+    }
+   ]
+  },
+  {
+   "id": "neram",
+   "group": "phone",
+   "name": "Neram",
+   "local": "நேரம்",
+   "tagline": "How long you use each app, by day, week and month. No internet needed.",
+   "about": "Neram (neram, the Tamil word for time) shows how long you use each app on your phone, by day, week and month. There are no ads, no account and no internet access: your usage never leaves the phone.",
+   "highlights": [
+    "Day / Week / Month tabs at the top, with ‹ › arrows to step back through earlier days, weeks or months",
+    "Total screen time for the period, plus the daily average for a week or month",
+    "Compared with before: \"25 min less than yesterday at this time (−18%)\", or more than last week or last month",
+    "A bar chart: screen time per hour for a day, per day for a week or a month"
+   ],
+   "sources": [
+    {
+     "repo": "neram",
+     "tag": "screen-time-latest",
+     "apk": "Neram.apk"
+    }
+   ]
+  },
+  {
+   "id": "alaimaani",
+   "group": "phone",
+   "name": "Alaimaani",
+   "local": "அலைமானி",
+   "tagline": "The real numbers behind your signal bars, in plain words.",
+   "about": "Alaimaani (alai, wave + maani, meter, as in வெப்பமானி, thermometer) shows how good your mobile signal really is: the actual numbers behind the bars, in plain words. There are no ads, no account, and no internet access at all.",
+   "highlights": [
+    "Signal shows a live gauge of your signal strength in dBm (RSRP on 4G/5G, RSCP on 3G, RSSI on 2G), coloured from…",
+    "Quality (SINR and RSRQ), with a note on why full bars can still mean slow data",
+    "4G, 4G+, 5G, or 5G on 4G (NSA), the way the operator actually connects you",
+    "Last 10 minutes graph, with the lowest, average and highest readings"
+   ],
+   "sources": [
+    {
+     "repo": "alaimaani",
+     "tag": "signal-latest",
+     "apk": "Alaimaani.apk"
+    }
+   ]
+  }
+ ],
+ "hero": [
+  [
+   "isaialai",
+   0
+  ],
+  [
+   "kural",
+   1
+  ],
+  [
+   "alaimaani",
+   0
+  ],
+  [
+   "pakkam",
+   0
+  ],
+  [
+   "folio",
+   0
+  ],
+  [
+   "selavu",
+   3
+  ],
+  [
+   "vaanilai",
+   1
+  ],
+  [
+   "lumen",
+   1
+  ]
+ ],
+ "webApps": [
+  [
+   "RSS Reader",
+   "https://akrishna87.github.io/Akrishna87/docs/rss-reader/"
+  ],
+  [
+   "Expense Tracker",
+   "https://akrishna87.github.io/Akrishna87/docs/expense-tracker/"
+  ],
+  [
+   "Tomorrow's Bag",
+   "https://akrishna87.github.io/Akrishna87/docs/"
+  ],
+  [
+   "My Music",
+   "https://akrishna87.github.io/Akrishna87/docs/music-player/"
+  ],
+  [
+   "World Clock",
+   "https://akrishna87.github.io/Akrishna87/docs/clock-app/"
+  ]
+ ]
+}

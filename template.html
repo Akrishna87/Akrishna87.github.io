@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aravind Krishna · Android apps</title>
+<meta name="claude:search" content="A catalogue of free Android apps by one developer: a vermilion masthead with a row of real phone screenshots, then the apps grouped by what they do, each with its launcher icon, Tamil name where it has one, screenshots and a button for the newest build. Bilingual Indian typography, light and dark.">
+<meta name="description" content="Free Android apps for music, reading, money and everyday planning. No ads, no accounts. Every download is the newest build.">
+<meta name="theme-color" content="#e2402a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Catamaran:wght@500;600;700;800&family=Hind+Madurai:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+
+<header class="mast">
+ <div class="wrap bar">
+  <a class="mark" href="#"><b>Aravind Krishna</b><span>Android apps</span></a>
+  <nav aria-label="Site"><a href="#install">How to install</a><a href="https://github.com/{{owner}}">GitHub</a></nav>
+ </div>
+ <div class="wrap hero">
+  <h1>Android apps by Aravind Krishna</h1>
+  <div class="hero-side">
+   <p class="lede">{{count}} free Android apps for music, reading, money and getting through the day. None of them shows ads, asks you to make an account or sends your data anywhere it doesn't need to go.</p>
+   <dl class="facts">
+    <div><dt>Apps</dt><dd>{{count}}</dd></div>
+    <div><dt>Updated this week</dt><dd>{{fresh}}</dd></div>
+    <div><dt>New builds checked</dt><dd>Daily</dd></div>
+   </dl>
+  </div>
+ </div>
+ <div class="phones" aria-label="Screens from the apps">
+{{phones}}
+ </div>
+</header>
+
+<nav class="index" aria-label="Sections"><div class="wrap scroll">
+{{index}}
+</div></nav>
+
+<main id="apps" class="wrap">
+{{groups}}
+</main>
+
+<section class="install" id="install" aria-labelledby="install-h">
+ <div class="wrap">
+  <h2 id="install-h">Installing takes a minute</h2>
+  <p class="sub">These apps come straight from GitHub rather than the Play Store, so Android asks a couple of extra questions the first time.</p>
+  <ol>
+   <li><b>Tap Download on your phone.</b> The file ends in .apk and lands in your Downloads.</li>
+   <li><b>Open the file.</b> The first time, Android asks you to allow installs from your browser. Turn it on, go back and tap Install.</li>
+   <li><b>If Play Protect warns you,</b> tap More details, then Install anyway. It warns because it hasn't seen the app on the Play Store.</li>
+  </ol>
+  <p class="sub">A new build installs over the old one and keeps your data. If Android says the app isn't installed, uninstall the old copy once and try again.</p>
+ </div>
+</section>
+
+<footer class="foot">
+ <div class="wrap cols">
+  <div>
+   <p class="mark"><b>Aravind Krishna</b><span>Android apps</span></p>
+   <p>Every download comes straight from the app's releases on <a href="https://github.com/{{owner}}">GitHub</a>, where the source code is too. New builds are checked every day; last checked {{checked}}.</p>
+  </div>
+  <div>
+   <h2>Web apps</h2>
+   <p class="web">{{web}}</p>
+  </div>
+ </div>
+</footer>
+</body>
+</html>
