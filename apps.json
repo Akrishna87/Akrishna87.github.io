@@ -25,6 +25,11 @@
    "id": "phone",
    "title": "Weather and phone",
    "blurb": "Weather, screen time and your signal."
+  },
+  {
+   "id": "temples",
+   "title": "Temples and calendar",
+   "blurb": "Temple timings, the Tamil calendar and auspicious times."
   }
  ],
  "apps": [
@@ -645,6 +650,48 @@
      "repo": "alaimaani",
      "tag": "signal-latest",
      "apk": "Alaimaani.apk"
+    }
+   ]
+  },
+  {
+   "id": "aalayam",
+   "group": "temples",
+   "name": "Aalayam",
+   "local": "ஆலயம்",
+   "tagline": "Hindu temples across India, with darshan and pooja times.",
+   "about": "Aalayam (ஆலயம், temple) lists 501 Hindu temples across India with their darshan and pooja times, entirely offline. Timings for smaller temples are approximate, so check locally before a long trip.",
+   "highlights": [
+    "All 108 Divya Desams, the Arupadai Veedu and 51 Shakti Peethams, plus temple groups",
+    "Near me tab finds temples around you; location is used only when you tap it and is never stored or shared",
+    "Google Maps location for every temple",
+    "Favourites with import and export, and themes you can tune to your own colour"
+   ],
+   "sources": [
+    {
+     "repo": "aalayam",
+     "tag": "aalayam-latest",
+     "apk": "Aalayam.apk"
+    }
+   ]
+  },
+  {
+   "id": "nalla-neram",
+   "group": "temples",
+   "name": "Nalla Neram",
+   "local": "நல்ல நேரம்",
+   "tagline": "A Tamil calendar with nalla neram, rahu kalam and festivals for every day.",
+   "about": "Nalla Neram (நல்ல நேரம், auspicious time) is a monthly Tamil calendar in the style of the printed wall calendar, with the Tamil date in every cell. The panchangam is calculated approximately for Chennai and works entirely offline, in தமிழ், Tanglish or English.",
+   "highlights": [
+    "Tap any date for nakshatram, thithi, nalla neram and gowri nalla neram",
+    "Rahu kalam, yamagandam and kuligai for the day",
+    "Festivals and observances in the cells, with an important-days list for the month",
+    "A vasthu direction compass"
+   ],
+   "sources": [
+    {
+     "repo": "nalla-neram",
+     "tag": "nalla-neram-latest",
+     "apk": "NallaNeram.apk"
     }
    ]
   }
